@@ -31,7 +31,14 @@
   --color-info: #6bc6ff;
 
   /* ========================================
-     02. Typography
+     02. Layout
+  ======================================== */
+
+  --container-max-width: 1200px;
+  --container-padding-x: 16px;
+
+  /* ========================================
+     03. Typography
   ======================================== */
 
   /* Font families */
@@ -52,14 +59,8 @@
   --font-size-label: 13px;
   --font-size-caption: 12px;
 
-  /* Additional font sizes */
-  --font-size-10: 10px;
-  --font-size-14: 14px;
-  --font-size-15: 15px;
-  --font-size-18: 18px;
-
   /* ========================================
-     03. Spacing
+     04. Spacing
   ======================================== */
 
   --spacing-4: 4px;
@@ -72,14 +73,14 @@
   --spacing-64: 64px;
 
   /* ========================================
-     04. Borders
+     05. Borders
    ======================================= */
 
   --border: 1px solid var(--color-border);
   --border-accent: 1px solid var(--color-border-accent);
 
   /* ========================================
-     05. Border radius
+     06. Border radius
   ======================================== */
 
   --radius-sm: 8px;
@@ -89,7 +90,7 @@
   --radius-full: 9999px;
 
   /* ========================================
-     06. Transitions
+     07. Transitions
   ======================================== */
 
   --transition-duration: 0.2s;

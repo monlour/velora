@@ -8,7 +8,7 @@ const Header = () => {
     <header className={styles.root}>
       <div className={styles.inner}>
         <Logo />
-        <Button variant="header-action" icon={<PlusIcon aria-hidden="true" />}>
+        <Button variant="header-action" icon={<PlusIcon />}>
           Add route
         </Button>
       </div>

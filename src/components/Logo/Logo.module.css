@@ -25,11 +25,11 @@
 
 .name {
   font-family: var(--font-family-heading);
-  font-size: var(--font-size-18);
+  font-size: 18px;
   font-weight: var(--font-weight-bold);
 }
 
-@media (max-width: 767px) {
+@media (max-width: 480px) {
   .root {
     column-gap: 10px;
   }

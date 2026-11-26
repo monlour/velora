@@ -1,0 +1,42 @@
+.root {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: var(--radius-full);
+}
+
+.iconWrapper {
+  margin-right: var(--spacing-8);
+}
+
+.text,
+.suffix {
+  font-size: var(--font-size-caption);
+}
+
+.suffix::before {
+  content: ' · ';
+  white-space: pre;
+}
+
+.sm {
+  height: 28px;
+}
+
+.md {
+  padding-inline: 12px;
+  height: 36px;
+}
+
+.accentVariant,
+.neutralVariant {
+  border: var(--border);
+}
+
+.accentVariant {
+  background-color: var(--color-surface);
+}
+
+.accentVariant .iconWrapper {
+  color: var(--color-accent);
+}

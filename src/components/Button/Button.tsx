@@ -4,7 +4,7 @@ import styles from './Button.module.css';
 
 type DefaultButtonProps = {
   children: string;
-  variant?: 'default';
+  variant?: 'default' | 'ghost';
   icon?: ReactElement;
 };
 
@@ -21,9 +21,9 @@ const Button = ({children, variant = 'default', icon}: ButtonProps) => {
     <button
       className={clsx(styles.root, {
         [styles.headerAction]: variant === 'header-action',
+        [styles.ghost]: variant === 'ghost',
       })}
       type="button"
-      aria-label={variant === 'header-action' ? children : undefined}
     >
       {icon}
       {variant === 'header-action' ? (

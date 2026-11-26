@@ -4,7 +4,7 @@ import styles from './Logo.module.css';
 const Logo = () => {
   return (
     <a className={styles.root} href="/">
-      <span className={styles.iconWrapper} aria-hidden="true">
+      <span className={styles.iconWrapper}>
         <BicycleIcon className={styles.icon} />
       </span>
       <span className={styles.name}>Velora</span>

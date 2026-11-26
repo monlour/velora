@@ -1,0 +1,148 @@
+.root {
+  margin-top: 40px;
+  margin-bottom: 64px;
+}
+
+.inner {
+  display: flex;
+  background: linear-gradient(90deg, #121815 0%, #18211d 100%);
+  border: var(--border);
+  border-radius: 32px;
+  overflow: hidden;
+}
+
+.info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  row-gap: var(--spacing-24);
+  padding: 40px 48px;
+}
+
+.meta {
+  display: flex;
+}
+
+.metaItem {
+  font-size: var(--font-size-caption);
+  color: var(--color-accent);
+  text-transform: uppercase;
+}
+
+.metaItem:not(:last-child)::after {
+  content: '  ·  ';
+  white-space: pre;
+}
+
+.title {
+  font-size: clamp(32px, 24px + 2vw, 48px);
+  font-weight: var(--font-weight-regular);
+  line-height: 105%;
+  letter-spacing: -1.6px;
+}
+
+.description {
+  color: var(--color-text-secondary);
+  line-height: 150%;
+}
+
+.actions {
+  display: flex;
+  column-gap: var(--spacing-12);
+}
+
+.stats {
+  display: flex;
+  column-gap: var(--spacing-24);
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  row-gap: 2px;
+}
+
+.statItem:not(:last-child) {
+  flex-direction: column-reverse;
+}
+
+.statItem:not(:last-child) .label,
+.statItem:last-child .value {
+  font-size: var(--font-size-caption);
+  color: var(--color-text-muted);
+}
+
+.statItem:not(:last-child) .value,
+.statItem:last-child .label {
+  font-family: var(--font-family-heading);
+  font-size: 18px;
+  font-weight: var(--font-weight-bold);
+}
+
+.media {
+  position: relative;
+  flex: 0 1 46%;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  box-shadow: 0 0 72px rgba(99, 245, 154, 0.32);
+}
+
+.badgeWrapper {
+  position: absolute;
+  left: var(--spacing-16);
+  bottom: var(--spacing-16);
+  z-index: 100;
+}
+
+@media (max-width: 1248px) {
+  .root:global(.container) {
+    max-width: 100%;
+    padding-inline: 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .inner {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .root {
+    margin-top: var(--spacing-24);
+    margin-bottom: var(--spacing-48);
+  }
+
+  .root:global(.container) {
+    padding-inline: 16px;
+  }
+
+  .inner {
+    border-radius: var(--radius-xl);
+  }
+
+  .info {
+    row-gap: 20px;
+    padding: 24px;
+  }
+
+  .metaItem:nth-last-child(2)::after {
+    content: none;
+  }
+
+  .metaItem:last-child {
+    display: none;
+  }
+
+  .actions {
+    display: none;
+  }
+
+  .statItem:last-child {
+    display: none;
+  }
+}
